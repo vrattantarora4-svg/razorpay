@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "razorpay-payments",
+  "version": "0.1.0",
+  "description": "Looks up Razorpay payments, orders, refunds and settlements, and creates payment links, using the Razorpay MCP server.",
+  "author": {
+    "name": "vrattantarora4-svg"
+  },
+  "extensions": {
+    "com.microsoft.copilot": {
+      "displayName": "Razorpay Payments",
+      "shortDescription": "Razorpay payments, refunds, settlements and payment links",
+      "developer": {
+        "name": "vrattantarora4-svg",
+        "websiteUrl": "https://razorpay.com",
+        "privacyUrl": "https://razorpay.com/privacy/",
+        "termsOfUseUrl": "https://razorpay.com/terms/"
+      },
+      "icons": {
+        "color": "./com.microsoft.copilot/color.png"
+      }
+    }
+  }
+}
